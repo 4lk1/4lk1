@@ -1,54 +1,115 @@
+<img src="https://capsule-render.vercel.app/api?type=venom&height=220&color=0:000000,100:a371f7&text=Alki%20Leka&fontSize=60&fontColor=FFFFFF&animation=fadeIn&fontAlignY=40&desc=Master%E2%80%99s%20Student%20in%20Mathematical%20and%20Computer%20Engineering&descSize=22&descColor=FFFFFF&descAlignY=65" width="100%"/>
+
+<p align="center">
+  <a href="https://komarev.com/ghpvc/?username=4lk1">
+    <img src="https://komarev.com/ghpvc/?username=4lk1&label=Profile%20views&color=00FFFF&style=flat-square" alt="4lk1's profile views" />
+  </a>
+</p>
+
+<img src="https://user-images.githubusercontent.com/74038190/225813708-98b745f2-7d22-48cf-9150-083f1b00d6c9.gif" alt="Banner" width="100%" />
+
+## 📌 About Me
+- I’m pursuing a master’s in Mathematical and Computer Engineering at the University of Tirana. I’m an Erasmus+ exchange student at RheinAhrCampus, Hochschule Koblenz. I use Python and R for scientific computing and statistical data analysis. I work with Linux, Bash, and Docker to automate tasks and set up development environments. I’m interested in applying AI to software engineering.
+
+
+## 🧠 My Focus Areas
+- Scientific Computing & Statistical Data Analysis
+- Applied AI for Software Engineering
+- Linux Automation & Containerization
+
+
+## 📊 GitHub Stats & Trophies
+<p align="center">
+  <a href="https://github.com/4lk1">
+    <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=4lk1&cache_seconds=7200&layout=compact&theme=github_dark&border_radius=10" alt="4lk1's GitHub Stats" />
+  </a>
+  <img src="https://streak-stats.demolab.com/?user=4lk1&theme=github_dark&hide_border=true&cache_seconds=86400" alt="4lk1's GitHub Streak" width="49%" />
+</p>
+<p align="center">
+  <img src="https://trophy.ryglcloud.net/?username=4lk1&theme=github_dark&no-frame=true&no-bg=true&margin-w=4&cache_seconds=86400" alt="Alki Leka's GitHub Trophies" />
+</p>
 <div align="center">
-  <img width="100%" src="./assets/profile-banner.png" alt="Alki Leka · Mathematical and Computer Engineering · AI, software security, and Linux systems" />
+  <img src="profile-3d-city.svg" alt="3D City" width="100%" />
 </div>
 
+
+## 🛠️ Languages & Tools
+
+<h3 align="center">Programming Languages</h3>
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&amp;size=16&amp;duration=2300&amp;pause=1300&amp;color=C9B6FF&amp;center=true&amp;vCenter=true&amp;repeat=false&amp;width=410&amp;height=38&amp;lines=Simulate+%C2%B7+Test+%C2%B7+Automate" />
-    <img width="410" src="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&amp;size=16&amp;duration=2300&amp;pause=1300&amp;color=51349A&amp;center=true&amp;vCenter=true&amp;repeat=false&amp;width=410&amp;height=38&amp;lines=Simulate+%C2%B7+Test+%C2%B7+Automate" alt="Simulate, test, automate" />
-  </picture>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="40" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" width="40" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="C++" width="40" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="C#" width="40" />
+
+</p>
+
+<h3 align="center">Frontend</h3>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" width="40" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML5" width="40" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS3" width="40" />
+  <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="Tailwind CSS" width="40" />
+
+</p>
+
+<h3 align="center">Backend</h3>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="Node.js" width="40" />
+
+</p>
+
+<h3 align="center">Database</h3>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="MySQL" width="40" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="40" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" alt="MongoDB" width="40" />
+
+</p>
+
+<h3 align="center">DevOps & Cloud</h3>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" width="40" />
+  <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="Kubernetes" width="40" />
+  <img src="https://www.vectorlogo.zone/logos/amazon_aws/amazon_aws-icon.svg" alt="AWS" width="40" />
+
+</p>
+
+<h3 align="center">Tools</h3>
+<p align="center">
+  <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="40" />
+  <img src="https://www.vectorlogo.zone/logos/visualstudio_code/visualstudio_code-icon.svg" alt="VS Code" width="40" />
+  <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="Figma" width="40" />
+
 </p>
 
 <p align="center">
-  <a href="#technical-focus">Technical focus</a>
-  &nbsp;·&nbsp;
-  <a href="#toolkit">Toolkit</a>
-  &nbsp;·&nbsp;
-  <a href="https://github.com/4lk1?tab=repositories">Repositories ↗</a>
+  <a href="https://github.com/4lk1">
+    <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=4lk1&langs_count=8&layout=compact&theme=github_dark&border_radius=10" alt="Top Languages" />
+  </a>
 </p>
 
-## About me
+![Top language](https://stats.pphat.top/languages?username=4lk1)
+<br/>
 
-I’m Alki, a master’s student with a background in **Mathematical and Computer Engineering** from the **University of Tirana**. Through Erasmus+, I’ve also studied at **RheinAhrCampus, Hochschule Koblenz**, where my coursework has included scientific data analysis.
+## 🔗 Connect with Me
+<p align="center">
+  <a href="www.linkedin.com/in/alki-leka">
+    <img src="https://raw.githubusercontent.com/gauravghongde/social-icons/master/SVG/Color/LinkedIN.svg" alt="LinkedIn" width="40" />
+  </a>
+  <a href="alkileka.tech">
+    <img src="https://raw.githubusercontent.com/gauravghongde/social-icons/master/SVG/Color/WWW.svg" alt="Website" width="40" />
+  </a>
+</p>
 
-I like problems where I can test an idea directly. In R, that might mean simulating a distribution and comparing the results with what the math predicts. In Linux, it might mean tracing a failure through a containerized service and checking whether the fix holds after a restart.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/abozanona/abozanona/output/pacman-contribution-graph-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/abozanona/abozanona/output/pacman-contribution-graph.svg">
+  <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/abozanona/abozanona/output/pacman-contribution-graph.svg">
+</picture>
 
-## Technical focus
+<p align="center"><a href="https://www.buymeacoffee.com/chamidudili" target="_blank"><img src="https://www.buymeacoffee.com/assets/img/custom_images/orange_img.png" alt="Buy Me A Coffee" style="height: 41px !important;width: 174px !important;box-shadow: 0px 3px 2px 0px rgba(190, 190, 190, 0.5) !important;-webkit-box-shadow: 0px 3px 2px 0px rgba(190, 190, 190, 0.5) !important;" ></a></p>
 
-| Area | What I’m exploring |
-| :--- | :--- |
-| **AI & scientific computing** | Statistical simulation, resampling, and how to evaluate model results against a baseline |
-| **Software security** | Input validation, application security, and regression tests for bug fixes |
-| **Linux systems & automation** | Containerized services, service dependencies, and scripting repeatable setups |
-
-### What I’m learning now
-
-- **Scientific computing with R.** Comparing sampling methods, using the bootstrap to estimate uncertainty, and checking the assumptions behind regression models.
-- **Reliable services on Linux.** Working through container health checks, persistent data, and what happens when a dependency starts late or fails.
-- **AI-assisted development.** Exploring where models help with code review and how tests can verify the changes they propose.
-
-## Toolkit
-
-| | Technologies |
-| :--- | :--- |
-| **Programming & analysis** | `Python` · `R` · `C` · `C++` · `C#` · `Bash` |
-| **Systems & tooling** | `Linux` · `Docker` · `Docker Compose` · `Git` · `MariaDB` |
-| **Application development** | `React` · `Vite` · `Tailwind CSS` · `.NET` |
-
-## GitHub activity
-
-<a href="https://github.com/4lk1#contributions">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=4lk1&amp;bg_color=0B0F22&amp;color=DDD5FC&amp;line=B9A5FF&amp;point=F5F2FF&amp;area=true&amp;area_color=59438B&amp;hide_border=true&amp;hide_title=true" alt="Recent GitHub contributions for 4lk1" />
-</a>
-
-[View my contribution calendar ↗](https://github.com/4lk1#contributions)
+<div align="center">
+  <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" alt="Bottom Line" width="100%" />
+</div>
